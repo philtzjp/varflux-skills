@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@startingpoint/config':
-        specifier: https://github.com/philtzjp/startingpoint/releases/download/v0.3.2/startingpoint-config-0.3.2.tgz
-        version: https://github.com/philtzjp/startingpoint/releases/download/v0.3.2/startingpoint-config-0.3.2.tgz(vite-plus@1.7.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-preview@5.1.0)(@vitest/ui@5.1.0)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.0)(yaml@2.9.1))
+        specifier: https://github.com/philtzjp/startingpoint/releases/download/v0.5.0/startingpoint-config-0.5.0.tgz
+        version: https://github.com/philtzjp/startingpoint/releases/download/v0.5.0/startingpoint-config-0.5.0.tgz(vite-plus@1.7.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-preview@5.1.0)(@vitest/ui@5.1.0)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.0)(yaml@2.9.1))
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -925,9 +925,9 @@ packages:
     resolution: {integrity: sha512-FEEO30qQ9LmlJyVEuiLBsVAW59/KNBprnS8WZ12BuAr6LFpm1CrNPCl0PYR2cqnu4RL2esQ9tbKoCDQIPDfhIQ==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@startingpoint/config@https://github.com/philtzjp/startingpoint/releases/download/v0.3.2/startingpoint-config-0.3.2.tgz':
-    resolution: {integrity: sha512-gjE1byhP9O5X4B4aa5OoQAEKtLU7q9AWqxiHbEA8+SQD5IHxRLcrxsicqVDlHThsC/XNVpE+adUjfYj18NEevQ==, tarball: https://github.com/philtzjp/startingpoint/releases/download/v0.3.2/startingpoint-config-0.3.2.tgz}
-    version: 0.3.2
+  '@startingpoint/config@https://github.com/philtzjp/startingpoint/releases/download/v0.5.0/startingpoint-config-0.5.0.tgz':
+    resolution: {integrity: sha512-f5jpecRSuS2Fn+XY2AZTz6IOseB99pBHvmeifvG9qUkupo428BN1NOXbMrWLN9fdU7K8andEQ+rIkOEccIjp2g==, tarball: https://github.com/philtzjp/startingpoint/releases/download/v0.5.0/startingpoint-config-0.5.0.tgz}
+    version: 0.5.0
     hasBin: true
     peerDependencies:
       vite-plus: '>=1.0.0'
@@ -2443,7 +2443,7 @@ snapshots:
       '@sentry/conventions': 0.38.0
       '@sentry/core': 11.27.0
 
-  '@startingpoint/config@https://github.com/philtzjp/startingpoint/releases/download/v0.3.2/startingpoint-config-0.3.2.tgz(vite-plus@1.7.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-preview@5.1.0)(@vitest/ui@5.1.0)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.0)(yaml@2.9.1))':
+  '@startingpoint/config@https://github.com/philtzjp/startingpoint/releases/download/v0.5.0/startingpoint-config-0.5.0.tgz(vite-plus@1.7.0(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/browser-preview@5.1.0)(@vitest/ui@5.1.0)(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(yaml@2.9.1))(vitest@5.1.0)(yaml@2.9.1))':
     dependencies:
       yaml: 2.9.1
     optionalDependencies:
