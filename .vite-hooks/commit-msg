@@ -5,7 +5,4 @@ if [ ! -f "$CLI" ]; then
     exit 1
 fi
 
-case "$(uname -s 2>/dev/null)" in
-    MINGW*|MSYS*|CYGWIN*) vp exec node "$CLI" commit-msg "$1" ;;
-    *) vpx "$CLI" commit-msg "$1" ;;
-esac
+vpx "$CLI" commit-msg "$1"
